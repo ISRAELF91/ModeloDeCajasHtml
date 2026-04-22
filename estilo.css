@@ -1,0 +1,86 @@
+.caja-estricta {
+    /* MARGIN - 4 lados diferentes */
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    /* PADDING - 4 lados diferentes */
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    /* BORDER - 4 lados diferentes */
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    /* BORDER-RADIUS - 4 esquinas diferentes */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/*PORTADA*/
+.enlace-btn {
+    display: inline-block; /* Necesario para que el margin funcione en enlaces */
+    text-decoration: none;
+    background-color: #f7941d;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.enlace-btn:hover {
+    background-color: #d67a12;
+}
+
+/*EJERCICIO 1: TARJETAS*/
+.tarjeta {
+    min-width: 300px;
+    min-height: 150px;
+    background-color: #2c3e50;
+    color: white;
+    display: inline-block; /* Para que se pongan una al lado de otra */
+    vertical-align: top;
+}
+
+.resaltado {
+    background-color: #f1c40f;
+    color: #000;
+    font-weight: bold;
+    padding: 2px 5px;
+}
+
+/*EJERCICIO 2: CAJA DE CONTENIDO */
+.caja-ejercicio2 {
+    min-width: 300px;
+    min-height: 150px;
+    background-color: #8e44ad;
+    color: white;
+}
+
+/*EJERCICIO 3: ESTRUCTURA WEB*/
+.bloque-ej3 {
+    /* Medidas requeridas para el Ejercicio 3 */
+    width: auto;
+    min-height: 100px;
+}
+
+/* Colores específicos para que se diferencien */
+.h-ej3 { background-color: #1abc9c; color: white; }
+.n-ej3 { background-color: #34495e; color: white; }
+.art-ej3 { background-color: #27ae60; color: white; display: inline-block; width: 60%; vertical-align: top; }
+.as-ej3 { background-color: #e67e22; color: white; display: inline-block; width: 25%; vertical-align: top; }
+.f-ej3 { background-color: #c0392b; color: white; }
+
+/* Botones para regresar */
+.btn-volver {
+    display: block;
+    margin-top: 20px;
+    color: blue;
+    text-decoration: underline;
+}
